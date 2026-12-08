@@ -12,7 +12,9 @@ We are comparing three training methods:
 
 The project uses a Convolutional Neural Network (CNN) trained on Fashion-MNIST. CodeCarbon is used to estimate energy consumption and CO₂-equivalent emissions.
 
-**Progress Presentation:** November 9, 2026
+**Project deliverables:** IEEE paper, final presentation, software, and
+[user manual](docs/user_manual.md). The project guide deadline is December 12,
+2026.
 
 ---
 
@@ -181,7 +183,9 @@ energy-aware-early-stopping/
 │   └── test_train.py
 ├── docs/
 │   ├── research_notes.md
-│   └── eaes_design.md
+│   ├── eaes_design.md
+│   ├── user_manual.md
+│   └── EAES_Final_Report.docx
 ├── data/
 └── results/
     ├── history.csv                 # preserved Phase 1, three-epoch results
@@ -406,15 +410,15 @@ Research background and citations are documented in `docs/research_notes.md`.
 - [x] Record estimated energy consumption per epoch
 - [x] Implement EAES stopping logic
 - [x] Test stopping conditions
-- [ ] Select initial low, medium, and high thresholds
+- [x] Select and evaluate initial low, medium, and high thresholds
 
 ### Joint Tasks
 
 - [x] Integrate the baseline and EAES implementations
 - [x] Verify consistent experimental settings
-- [ ] Begin repeated experiments
-- [ ] Generate comparison graphs
-- [ ] Analyze preliminary results
+- [x] Complete repeated experiments across three seeds
+- [x] Generate comparison graphs
+- [x] Analyze and document results and limitations
 
 ---
 
@@ -423,11 +427,11 @@ Research background and citations are documented in `docs/research_notes.md`.
 | Phase | Tasks | Status |
 |---|---|---|
 | Phase 1 | Dataset, CNN, research, EAES design, energy-tracking test | Completed |
-| Phase 2 | Implement and smoke-test all three training methods | Implementation complete; full runs pending |
-| Phase 3 | Repeated experiments and comparison of training methods | Planned |
-| Phase 4 | Results analysis and progress presentation | Planned |
-| Final Stage | Further experiments, refinements, and final project report | Planned |
+| Phase 2 | Implement and smoke-test all three training methods | Completed |
+| Phase 3 | Repeated experiments and comparison of training methods | Completed: 15 valid runs |
+| Phase 4 | Analyze results and document limitations | Completed for the initial study |
+| Final Stage | IEEE paper, final presentation, software, and user manual | Submission preparation |
 
-**Progress Presentation:** November 9, 2026
-
-**Target:** Approximately 75% project completion with working stopping methods and preliminary experimental results.
+The standalone [user manual](docs/user_manual.md) provides Windows setup,
+run, analysis, and output-interpretation instructions. The final project guide
+sets the submission deadline at 11:59 p.m. on December 12, 2026.
